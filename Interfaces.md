@@ -34,7 +34,7 @@ Components that communicate with each other through programming interfaces are:
 
 ### Command Line Interface
 
-    multiply get_data_urls --config CONFIG --roi ROI --start_time START_TIME END_TIME 
+    multiply get_data_urls --config CONFIG --roi ROI --start_time START_TIME --end_time END_TIME 
         --data_types DATA_TYPES --DOWNLOAD --working_dir WORKING_DIR --download_dir DOWNLOAD_DIR
         Retrieves a list of urls for the data that intersect with the roi, lie between start_time and end_time and are
         of any of the specified data_types.
