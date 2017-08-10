@@ -30,6 +30,8 @@ Components that communicate with each other through programming interfaces are:
 
 # Component Interfaces
 
+In this section we list CLI and API definitions. These are opened here for discussion. They shall ultimately be implemented and used by other components.
+
 ## Data Access Component
 
 ### Command Line Interface
