@@ -90,7 +90,7 @@ In this section we list CLI and API definitions. These are opened here for discu
 
 ### Python Interface
 
-    def get_data_urls(parameters: List[str], state_mask: List[bool], time: str, 
+    def get_mean_state_vector(parameters: List[str], state_mask: List[bool], time: str, 
         logger: ?, file_lcc_biome=?, file_prior=?) -> List[float], List[List[float]]
         """Retrieves a state vector and an inverse covariance matrix
         :param parameters: A list of parameters for which priors need to be available those 
