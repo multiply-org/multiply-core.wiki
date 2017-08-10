@@ -10,14 +10,14 @@ The config file is a file in YAML format ( https://en.wikipedia.org/wiki/YAML ) 
         - output_directory_root: /some/where/
         # - output_prefix: my_test_33
 
-Inference:	# inference config
-    - parameters:
-        - LAI
-        - soil_moisture
-    - optical_operator_library: some_operator.nc   # Optional
-    - sar_operator_library: some_other_operator.nc # Optional
-    - a: identity
-    - inflation: 1e3`
+    Inference:	# inference config
+        - parameters:
+            - LAI
+            - soil_moisture
+        - optical_operator_library: some_operator.nc   # Optional
+        - sar_operator_library: some_other_operator.nc # Optional
+        - a: identity
+        - inflation: 1e3`
 
 The parameters in the section 'General' are required by more than one component. They shall ensure that parameter values are equal across all components.
 Below the 'General' section there can be component-specific sections which can hold component-specific parameters.
