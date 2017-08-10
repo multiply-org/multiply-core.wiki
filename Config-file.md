@@ -21,3 +21,6 @@ The config file is a file in YAML format ( https://en.wikipedia.org/wiki/YAML ) 
 
 The parameters in the section 'General' are required by more than one component. They shall ensure that parameter values are equal across all components.
 Below the 'General' section there can be component-specific sections which can hold component-specific parameters.
+
+When a component is called with a config file, it will first check whether all mandatory parameters are provided in a valid state. If they are not, an exception is thrown. Every component shall expect that the config file sets all parameters, but also offer command line input parameters. When a parameter is declared both in the config file and as an additional CLI parameter, the CLI value will be used.
+Users are responsible for setting up the config files correctly (at a later point in the project when we have a GUI, config files will be created by the platform).
