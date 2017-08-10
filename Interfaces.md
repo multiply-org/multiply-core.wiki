@@ -107,7 +107,7 @@ In this section we list CLI and API definitions. These are opened here for discu
         :return: The updated mean state vector and the associated inverse covariance matrix.
         """
 
-## Prior Engine
+## Inference Engine
 
 ### Command Line Interface
 
