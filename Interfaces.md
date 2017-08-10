@@ -86,3 +86,53 @@ In this section we list CLI and API definitions. These are opened here for discu
         is true. NOTE: This might later be replaced, so users might enter a specific data store here. 
         :return: a list of urls to files of the requested data types.
         """
+## Prior Engine
+
+### Python Interface
+
+    def get_data_urls(parameters: List[str], state_mask: List[bool], time: str, 
+        logger: ?, file_lcc_biome=?, file_prior=?) -> List[float], List[List[float]]
+        """Retrieves a state vector and an inverse covariance matrix
+        :param parameters: A list of parameters for which priors need to be available those 
+        will be inferred).
+        :param state_mask: A georeferenced array that represents the space where solutions 
+        will be calculated. Spatial resolution should be set equal to highest observation. 
+        True values in this array represents pixels where the inference will be carried 
+        out, False values represent pixels for which no priors need to be defined 
+        (as those will not be used in the inference)
+        :param time: The time for which the prior needs to be derived
+        :param logger: A logger or "traceability database"
+        :param file_lcc_biome: ?
+        :param file_prior: ?
+        :return: The updated mean state vector and the associated inverse covariance matrix.
+        """
+
+## Prior Engine
+
+### Command Line Interface
+
+    multiply infer --config CONFIG --roi ROI --start_time START_TIME --end_time END_TIME 
+        --spatial_res SPATIAL_RES --time_interval TIME_INTERVAL --observations OBSERVATIONS 
+        --a A --inflation --INFLATION --output_dir OUTPUT_DIR --parameters PARAMETERS 
+        Performs inference on a set of observations, taking into account the spatial and
+        temporal constraints.
+        -config A config file in YAML format. This file will expect the parameters 
+        also listed below:
+        - roi: The spatial extent of the region of interest, given as wkt string. EO products 
+        that intersect this zone will be included. If not given, it is assumed that the whole 
+        globe is the region of interest.
+        - start_time: The earliest time for which EO data is requested. Given in ISO format. 
+        Must not be later than end_time.
+        - end_time: The latest time for which EO data is requested. Given in ISO format, 
+        must not be earlier than start_time. Optional.
+        - spatial_res: The spatial resolution of the output grid. Specified in m. Mandatory.
+        - time_interval: The interval between start_time and end_time for which inferences
+        shall be made. Mandatory.
+        - observations: The observations on which to operate. These are outputs of the high res
+        and SAR pre-processing branches. Mandatory.
+        - a: (what is this?). Optional, default is identity matrix.
+        - inflation: (What is this?) Optional, default is 1e-3.
+        - output_dir: The directory to which the inference result shall be written. Mandatory.
+        - parameters: The names of the biophysical parameters that shall be derived. Mandatory.
+        Returns: One (or more?) NetCDF file(s) that contain(s) the requested biophysical 
+        parameters for the stated roi and temporal selection
