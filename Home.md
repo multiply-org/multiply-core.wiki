@@ -1,0 +1,1 @@
+This is the internal Wiki of the MULTIPLY development team. This Wiki shall serve to provide guidelines and links, list agreed conventions, and provide carifications on issues.
