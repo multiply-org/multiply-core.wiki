@@ -16,5 +16,7 @@ As exchange format for eo data, use netcdf
 As exchange format for other files, use yaml
 
 # For processing
+
 Use ISO format for passing time values
+
 Use WKT format for passing spatial data
