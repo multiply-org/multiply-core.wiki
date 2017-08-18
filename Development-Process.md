@@ -29,3 +29,8 @@ As each component is independent of the others, they have their own version numb
 - the first digit shall be increased when a change has been introduced that makes it incompatible to older versions
 - the second digit shall be increased when new functionality has been added and it still is compatible to older versions
 - the third digit shall be increased when minor changes (such as bug fixes) have been made and it still is compatible to older versions
+
+# Setting up the project
+
+To access python code (or else) from other MULTIPLY repositories than the one you are working on, it will be necessary to execute the following command in the repository you want to use: python setup.py develop .
+This will cause that an egg-file is placed in your Python's site-packages directory, which holds a reference to the repository code. The python package in that repository can now be used in your repository (or whenever calling python, for that matter). When the code is changed, this change will also be available in the site-packages directory, meaning that you will always work with the latest version.
