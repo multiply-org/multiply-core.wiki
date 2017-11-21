@@ -8,17 +8,17 @@ In particular, repository managers should make sure that
 
 The repository managers and their deputies - as agreed on during the Coding Workshop - are:
 
-|Repository|Manager|Deputies|
-|----------|-------|--------|
-|Coarse Res Pre-Processing|José (UCL)|Tonio (BC)|
-|Data Access|Tonio (BC)|Olaf (BC)|
-|Emulation Framework|José (UCL) |Tonio (BC)|
-|Forward Operators|Thomas W. (LMU)|Tonio (BC)|
-|High Res Pre-Processing|Feng (UCL) |Olaf (BC)|
-|Inference Engine|José (UCL) |Tonio (BC)|
-|Prior Engine|Joris (UL) |Tonio (BC) / Thomas R. (LMU)|
-|Post-Processing|Joris (UL) |Tonio (BC)|
-|SAR Pre-Processing|Thomas W. (LMU)|Tonio (BC)|
+|Repository|Manager|Deputies|Link|
+|----------|-------|--------|----|
+|Coarse Res Pre-Processing|José (UCL)|Tonio (BC)|https://github.com/multiply-org/coarse-res-pre-processing|
+|Data Access|Tonio (BC)|Olaf (BC)|https://github.com/multiply-org/data-access|
+|Emulation Framework|José (UCL) |Tonio (BC)|https://github.com/multiply-org/emulation-framework|
+|Forward Operators|Thomas W. (LMU)|Tonio (BC)|https://github.com/multiply-org/forward-operators|
+|High Res Pre-Processing|Feng (UCL) |Olaf (BC)|https://github.com/multiply-org/high-res-pre-processing|
+|Inference Engine|José (UCL) |Tonio (BC)|https://github.com/multiply-org/inference-engine|
+|Prior Engine|Joris (UL) |Tonio (BC) / Thomas R. (LMU)|https://github.com/multiply-org/prior-engine|
+|Post-Processing|Joris (UL) |Tonio (BC)|https://github.com/multiply-org/post-processing|
+|SAR Pre-Processing|Thomas W. (LMU)|Tonio (BC)|https://github.com/multiply-org/sar-pre-processing|
 
 Orchestration is - for now - included in multiply-core, to where everyone in the MULTIPLY Team has writing rights. If it is moved to another directory, the repository manager will be Tonio and the deputy Olaf.
 There is not yet a dedicated manager or deputy for the visualization repository.
