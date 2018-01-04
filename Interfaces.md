@@ -141,13 +141,16 @@ In this section we list CLI and API definitions. These are opened here for discu
 
 ### Command Line Interface
 
-multiply sar_pre_processing --config CONFIG --input_folder INPUT_FOLDER --output_folder OUTPUT_FOLDER --gpt_path GPT_PATH --xml_graph_path XML_GRAPH_PATH --file_list FILE_LIST
-Process all files listed in file_list. If no file_list is specified all files in input_folder will be processed
-- config: A config file in YAML format. This file will expect the parameters also listed below:
-- input_folder: path to folder where downloaded files stored (format of the downloaded files should be .zip, standard format if downloading from Sentinel Data Hub). Mandatory.
-- output_folder: path to folder where preprocessed files are saved (three directorys will be created within the output_folder) Mandatory.
-- gpt_path: path to location of SNAP's graph-processing-tool, If not given no preprocessing at all.
-- xml_graph_path: path to location with xml-graphs for preprocessing. Mandatory.
-- normalisation_angle. Optional.
-- area_of_interest: For subsetting and therefore reduction of processing time. Optional.
-Returns: output_folder with all processed SAR files in NetCDF4 format.
+    multiply sar_pre_processing --config CONFIG --input_folder INPUT_FOLDER --output_folder OUTPUT_FOLDER 
+        --gpt_path --xml_graph_path XML_GRAPH_PATH --file_list FILE_LIST
+        Process all files listed in file_list. If no file_list is specified all files in input_folder will be processed
+        - config: A config file in YAML format. This file will expect the parameters also listed below:
+        - input_folder: path to folder where downloaded files stored (format of the downloaded files should be .zip, 
+        standard format if downloading from Sentinel Data Hub). Mandatory.
+        - output_folder: path to folder where preprocessed files are saved (three directorys will be created within the 
+        output_folder) Mandatory.
+        - gpt_path: path to location of SNAP's graph-processing-tool, If not given no preprocessing at all.
+        - xml_graph_path: path to location with xml-graphs for preprocessing. Mandatory.
+        - normalisation_angle. Optional.
+        - area_of_interest: For subsetting and therefore reduction of processing time. Optional.
+        Returns: output_folder with all processed SAR files in NetCDF4 format.
