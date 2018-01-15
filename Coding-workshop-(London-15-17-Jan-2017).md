@@ -26,19 +26,12 @@ Later on, add some national park in East Africa (?)
 
 # Work groups for next days
 
-* Optical high resolution pre-processing: Feng, Tonio
-* SAR pre-processing: Thomas W. Tonio
-* Prior: Joris, Thomas R. (Jose if questions)
 * Inference Engine
-  - SAR RT model: Thomas W. Nicola, Jose
-  - state propagation: Jose, Nicola, Tonio
   - bug fixing: Jose, Tonio
-
+  - SAR RT model: Thomas W., Nicola, Jose
+  - state propagation: Jose, Nicola, Tonio
+* Prior: Joris, Thomas R. (Jose if questions)
+* Optical high resolution pre-processing: Feng, Tonio
+* SAR pre-processing: Thomas W., Tonio
 * Orchestrator: Tonio, ???
-
-
-
-
-
-
 
