@@ -7,3 +7,7 @@
 * **Optical**: PROSAIL
 * **SAR**:  WCM + Oh model (possibly)
 
+# Infrastructure
+
+One issue is how is the platform going to be deployed for the demo. Installing it on people's laptops is unlikely to work, as we'd need to cope with different OS and OS versions, as well as the limitations of the actual laptops in terms of storage and processing power. A better option would be to have this hosted on some cloud provider (commercial or otherwise), and to access it from a browser using e.g. Jupyter notebooks (see an [earlier example running the earlier version of EO-LDAS](http://35.187.13.219:8000)). This simplifies things as all the data, code and so on are stored and managed in one single place. **However** this needs someone in charge of managing and setting everything up (and possibly paying for cloud services from Google or Amazon).
+
