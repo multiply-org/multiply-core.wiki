@@ -19,10 +19,10 @@ Proposed Setup:
 
 # Test sites
 
-**Munich** Agricultural area (growing season March up to September 2017)
-**Barrax** Agricultural area (growing season May until September/October)
+* **Munich** Agricultural area (growing season March up to September 2017)
+* **Barrax** Agricultural area (growing season May until September/October)
 
-Later on, add some national park in East Africa
+Later on, add some national park in East Africa (?)
 
 # Work groups for next days
 
