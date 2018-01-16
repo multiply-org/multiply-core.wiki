@@ -109,14 +109,14 @@ In this section we list CLI and API definitions. These are opened here for discu
 *edit:*
 
 prior engine is called by the orchestrator with method `get_mean_state_vector`.
-
-"""python
+```
 def get_mean_state_vector(date:str, variables:list[str])->dict:
+    """
     :param date: The date (time?) for which the prior needs to be derived
     :param variables: A list of variables (sm, lai, roughness, ..) for which priors need to be available
     :return: dictionary with keys being the variables and values being tuples of filenames and bands
-"""
-
+    """
+```
 ## Inference Engine
 
 ### Command Line Interface
