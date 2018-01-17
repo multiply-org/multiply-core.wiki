@@ -39,6 +39,18 @@ Later on, add some national park in East Africa (?)
 # What can we show at the Workshop in Frascati
 
 **Case 1**:
+Coarse resolution (Tanzania)
+  * optical data
+  * MODIS
+  * LAI
+  * faPAR
+
+**Case 2**:
+High and coarse resolution (Barrax test site)
+  * optical data (high and coarse resolution) SAR (high resolution)
+  * Show difference between coarse and high resolution data
+
+**Case 3**:
 High resolution (LMU test site)
   * switch observations (SAR, optical)
   * put optical and SAR RT-model together (results will be crap)
@@ -50,14 +62,5 @@ High resolution (LMU test site)
     * Optical RT-model
       * LMU site a lot of clouds, Barrax less clouds than LMU (who is the gap filling working)
 
-**Case 2**:
-High and coarse resolution (Barrax test site)
-  * optical data
-  * Show difference between coarse and high resolution data
 
-**Case 3**:
-Coarse resolution (Tanzania)
-  * optical data
-  * MODIS
-  * LAI
-  * faPAR
+
