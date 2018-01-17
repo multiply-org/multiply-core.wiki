@@ -14,6 +14,10 @@ One issue is how is the platform going to be deployed for the demo. Installing i
 Proposed Setup:
 * Hosting: 1) Run locally (see above), 2) Run cloud (who is going to pay?)
 * Participants: 30 people: 10 groups of three.
+   * 10 nodes
+   * 32 Gb per node (RAM)
+   * 4 cores per node
+   * 1-2 Tb total disk space
 * Virtual 'Machine' :-> Docker (available for Linux, also for  'Windows and Mac').  (graps updated version of the github on launch). 
 * Interfacing: 1) Standalone (electron) program with user-interface (not for the workshop), and 2) Jupiter Notebook (locally, or connect to cloud port). For individual case studies, 3) Command line interface. For interactive demonstration. (for higher API functionality with interface to config-file).
 
@@ -47,7 +51,8 @@ Coarse resolution (Tanzania)
 
 **Case 2**:
 High and coarse resolution (Barrax test site)
-  * optical data (high and coarse resolution) SAR (high resolution)
+  * optical data (high and coarse resolution)
+  * SAR (high resolution)
   * Show difference between coarse and high resolution data
 
 **Case 3**:
@@ -62,5 +67,13 @@ High resolution (LMU test site)
     * Optical RT-model
       * LMU site a lot of clouds, Barrax less clouds than LMU (who is the gap filling working)
 
+# Further information for Workshop timetable
 
+**Tuesday**
+9:00 justification + background on limitations (platform, RT-model etc)
+11:00: coarse resolution pre-processing optical data (atmospheric correction etc)
+14:00: pre-processing S1/S2
 
+# What needs to be organized
+* Wifi guest accouts (Peter)
+* unblocking of cloud solution in Frascati (check if the setup is working)
