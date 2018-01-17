@@ -77,3 +77,9 @@ High resolution (LMU test site)
 # What needs to be organized
 * Wifi guest accouts (Peter)
 * unblocking of cloud solution in Frascati (check if the setup is working)
+
+# responsibilities
+* set up system at Frascati (Tonio)
+* download and pre-process S1 data for every test site (Thomas W)
+* download and pre-process S2 data for every test site (Feng)
+
