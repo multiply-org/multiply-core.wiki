@@ -79,7 +79,7 @@ High resolution (LMU test site)
 * unblocking of cloud solution in Frascati (check if the setup is working)
 
 # responsibilities
-* set up system at Frascati (Tonio)
+* set up cloud system at Frascati (Tonio)
 * download and pre-process S1 data for every test site (Thomas W)
 * download and pre-process S2 data for every test site (Feng)
 
