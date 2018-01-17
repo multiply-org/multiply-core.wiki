@@ -56,7 +56,7 @@ High and coarse resolution (Barrax test site)
   * Show difference between coarse and high resolution data
 
 **Case 3**:
-* Coarse resolution (Tanzania)
+Coarse resolution (Tanzania)
   * optical data
   * MODIS
   * LAI
