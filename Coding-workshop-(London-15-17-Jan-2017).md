@@ -51,8 +51,7 @@ Coarse resolution (Tanzania)
 
 **Case 2**:
 High and coarse resolution (Barrax test site)
-  * optical data (high and coarse resolution)
-  * SAR (high resolution)
+  * optical data
   * Show difference between coarse and high resolution data
 
 **Case 3**:
