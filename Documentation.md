@@ -1,3 +1,18 @@
+### README.md
+
+For each repository, there shall be a README.md file in the main folder. This file will serve as first point of information for users and/or developers coming to a component of the MULTIPLY platform.
+The file should contain the following:
+
+- A short description of the repository, including a link to the main documentation ( http://multiply.readthedocs.io/en/latest/ )
+- A list of the content with short descriptions
+- An installation guide
+- A user guide
+- The License
+
+Note that these might partially overlap with the information to be provided in the main documentation (see the following chapter).
+
+### Read the Docs
+
 The documentation of the MULTIPLY platform shall be written into the doc folders at multiply-core. The files are in restructuredText-Format ( rst, https://en.wikipedia.org/wiki/ReStructuredText ) . For each component, there shall be 
 - a description of what it does
 - a specification of its input
