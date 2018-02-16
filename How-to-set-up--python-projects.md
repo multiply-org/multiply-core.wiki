@@ -21,6 +21,7 @@ Python projects within the MULTIPLY platforms shall follow the following structu
         .travis.yml
         setup.py
         LICENSE
+        CHANGES.MD
         README.MD
 
 - repository_name: The name of the repository. Should contain dashes, not underscores
@@ -31,4 +32,5 @@ Python projects within the MULTIPLY platforms shall follow the following structu
 - .travis.yml: configuration file for using Travis (see https://conda.io/docs/travis.html for a file that works with conda )
 - setup.py: Setup script required for installing the python package ( https://docs.python.org/3.6/distutils/setupscript.html )
 - LICENSE: File containing the license of the project. TBD.
-- README.MD: Readme-file in markdown format ( https://de.wikipedia.org/wiki/Markdown ). Shall shortly explain what the package does and how it can be used.
+- CHANGES.MD: Shall list the changes that took place between releases. Ususally, these will be new features or bug fixes.
+- README.MD: Readme-file in markdown format ( https://de.wikipedia.org/wiki/Markdown ). Shall shortly explain what the package does and how it can be used. See also https://github.com/multiply-org/multiply-core/wiki/Documentation#readmemd .
