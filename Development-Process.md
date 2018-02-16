@@ -25,10 +25,11 @@ There is not yet a dedicated manager or deputy for the visualization repository.
 
 # Versioning
 
-As each component is independent of the others, they have their own version number that increases independently of the other components. For assigning versions, please use the Semantic Versioning Scheme ( http://semver.org ). In a nuthsell, for a three digit version (such as x.y.z)
+As each component is independent of the others, they have their own version number that increases independently of the other components. For assigning versions, please use the Semantic Versioning Scheme ( http://semver.org ) and PEP-440 ( https://www.python.org/dev/peps/pep-0440/ ). In a nutshell, for a three digit version (such as x.y.z)
 - the first digit shall be increased when a change has been introduced that makes it incompatible to older versions
 - the second digit shall be increased when new functionality has been added and it still is compatible to older versions
 - the third digit shall be increased when minor changes (such as bug fixes) have been made and it still is compatible to older versions
+Versions under development shall be indicated by a trailing .devX, where X is any number. Version 0.4.dev2 is then higher than 0.4.dev1 which is higher than 0.3, but all are lower than 0.4.
 
 # Setting up the project
 
