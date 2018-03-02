@@ -49,8 +49,8 @@ The following is a handy iterator that chunks a GDAL file (or opened dataset).
         with a window on the original file"""
         """
         try:
-            width = g.RasterXSize
-            height = g.RasterYSize
+            width = fname.RasterXSize
+            height = fname.RasterYSize
         except AttributeError:
             g = gdal.Open(fname)
             if g is None:
